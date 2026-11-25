@@ -1,0 +1,5 @@
+# robots.txt do site Tipos de Café
+User-agent: *
+Disallow:
+
+Sitemap: https://github.com/designsvls/tipos-de-cafe2/sitemap.xml
